@@ -1,2 +1,219 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+/**
+ * HabitFan - Deep Green Theme Variables
+ * Primary: #2E7D32 (Deep Green)
+ * Accent: #66BB6A (Lighter Green)
+ * Background: #121C14 (Very Dark Greenish Grey)
+ * Text: #FFFFFF / #E8F5E9
+ */
+
+:root {
+  /* Primary Color - Deep Green */
+  --ion-color-primary: #2E7D32;
+  --ion-color-primary-rgb: 46, 125, 50;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #286e2c;
+  --ion-color-primary-tint: #438a46;
+
+  /* Secondary Color (Accent) - Soft Green */
+  --ion-color-secondary: #66BB6A;
+  --ion-color-secondary-rgb: 102, 187, 106;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #5a1045e;
+  --ion-color-secondary-tint: #75c279;
+
+  /* Tertiary - Tealish Green */
+  --ion-color-tertiary: #00695C;
+  --ion-color-tertiary-rgb: 0, 105, 92;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #005c51;
+  --ion-color-tertiary-tint: #1a786c;
+
+  /* Success */
+  --ion-color-success: #2e7d32;
+  --ion-color-success-rgb: 46, 125, 50;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #286e2c;
+  --ion-color-success-tint: #438a46;
+
+  /* Warning */
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /* Danger */
+  --ion-color-danger: #ef5350;
+  --ion-color-danger-rgb: 239, 83, 80;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d24946;
+  --ion-color-danger-tint: #f16462;
+
+  /* Dark */
+  --ion-color-dark: #121C14;
+  --ion-color-dark-rgb: 18, 28, 20;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #101912;
+  --ion-color-dark-tint: #2a332b;
+
+  /* Medium */
+  --ion-color-medium: #8CA390;
+  --ion-color-medium-rgb: 140, 163, 144;
+  --ion-color-medium-contrast: #000000;
+  --ion-color-medium-contrast-rgb: 0, 0, 0;
+  --ion-color-medium-shade: #7b8f7f;
+  --ion-color-medium-tint: #98ac9b;
+
+  /* Light */
+  --ion-color-light: #E8F5E9;
+  --ion-color-light-rgb: 232, 245, 233;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #ccd8cd;
+  --ion-color-light-tint: #eaf6eb;
+
+  /* Custom App Variables */
+  --app-bg-gradient: linear-gradient(135deg, #121C14 0%, #0d140e 100%);
+  --app-card-glass-bg: rgba(46, 125, 50, 0.15);
+  --app-card-glass-border: 1px solid rgba(102, 187, 106, 0.2);
+  --app-text-primary: #E8F5E9;
+  --app-text-secondary: #A5D6A7;
+  --app-header-gradient: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+}
+
+/* 
+ * Dark Theme - Applied Globally as default for Deep Green Vibe
+ */
+:root {
+  --ion-background-color: #121C14;
+  --ion-background-color-rgb: 18, 28, 20;
+
+  --ion-text-color: #E8F5E9;
+  --ion-text-color-rgb: 232, 245, 233;
+
+  --ion-color-step-50: #1d2720;
+  --ion-color-step-100: #29332b;
+  --ion-color-step-150: #353e37;
+  --ion-color-step-200: #404943;
+  --ion-color-step-250: #4c554e;
+  --ion-color-step-300: #57605a;
+  --ion-color-step-350: #636b66;
+  --ion-color-step-400: #6f7771;
+  --ion-color-step-450: #7a827d;
+  --ion-color-step-500: #868e89;
+  --ion-color-step-550: #919994;
+  --ion-color-step-600: #9da4a0;
+  --ion-color-step-650: #a9b0ac;
+  --ion-color-step-700: #b5bbb7;
+  --ion-color-step-750: #c0c6c3;
+  --ion-color-step-800: #ccd2ce;
+  --ion-color-step-850: #d8ddda;
+  --ion-color-step-900: #e3e8e6;
+  --ion-color-step-950: #eff4f1;
+
+  --ion-toolbar-background: #1B5E20;
+  --ion-toolbar-color: #ffffff;
+
+  --ion-item-background: rgba(46, 125, 50, 0.1);
+  --ion-item-color: #ffffff;
+
+  /* Dark Theme Variables (Existing) */
+  --ion-card-background: rgba(46, 125, 50, 0.15);
+
+  --ion-tab-bar-background: #0d140e;
+  --ion-tab-bar-color: #6c7a70;
+  --ion-tab-bar-color-selected: #66BB6A;
+}
+
+/* 
+ * Light Theme - Light Green Vibe
+ */
+body.light-theme {
+  --ion-color-primary: #2E7D32;
+  --ion-color-primary-rgb: 46, 125, 50;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #286e2c;
+  --ion-color-primary-tint: #438a46;
+
+  --ion-background-color: #F1F8E9;
+  /* Light Greenish White */
+  --ion-background-color-rgb: 241, 248, 233;
+
+  --ion-text-color: #1b5e20;
+  --ion-text-color-rgb: 27, 94, 32;
+
+  --ion-color-step-50: #e8f5e9;
+  --ion-color-step-100: #c8e6c9;
+  --ion-color-step-150: #a5d6a7;
+  --ion-color-step-200: #81c784;
+  --ion-color-step-250: #66bb6a;
+  --ion-color-step-300: #4caf50;
+  --ion-color-step-350: #43a047;
+  --ion-color-step-400: #388e3c;
+  --ion-color-step-450: #2e7d32;
+  --ion-color-step-500: #1b5e20;
+
+  /* Override Custom App Variables for Light Mode */
+  --app-bg-gradient: linear-gradient(135deg, #F1F8E9 0%, #DCEDC8 100%);
+  --app-card-glass-bg: rgba(255, 255, 255, 0.7);
+  --app-card-glass-border: 1px solid rgba(46, 125, 50, 0.1);
+  --app-text-primary: #1B5E20;
+  --app-text-secondary: #388E3C;
+  --app-header-gradient: linear-gradient(135deg, #43A047 0%, #2E7D32 100%);
+
+  --ion-toolbar-background: #43A047;
+  --ion-toolbar-color: #ffffff;
+
+  --ion-item-background: rgba(255, 255, 255, 0.7);
+  --ion-item-color: #1B5E20;
+
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-color: #8D6E63;
+  /* Brownish contrast */
+  --ion-tab-bar-color-selected: #2E7D32;
+}
+
+/* Global Styles */
+ion-content {
+  --background: var(--app-bg-gradient);
+}
+
+ion-header ion-toolbar {
+  --background: var(--app-header-gradient);
+  --color: #ffffff;
+}
+
+ion-fab-button {
+  --background: var(--ion-color-primary);
+  --color: #ffffff;
+}
+
+ion-button {
+  --border-radius: 12px;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #121C14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E7D32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1B5E20;
+}
