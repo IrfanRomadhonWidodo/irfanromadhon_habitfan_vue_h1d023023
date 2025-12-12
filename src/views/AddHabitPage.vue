@@ -22,7 +22,7 @@
         </div>
 
         <!-- Habit Name Input -->
-        <ion-item class="custom-input">
+        <ion-item class="custom-input" lines="none">
           <ion-label position="stacked">Nama Kebiasaan</ion-label>
           <ion-input
             v-model="habitName"
@@ -40,6 +40,7 @@
             <ion-datetime
               id="reminder-time"
               presentation="time"
+              hour-cycle="h23"
               :value="reminderTime || undefined"
               @ionChange="onTimeChange"
               :prefer-wheel="true"
@@ -72,7 +73,7 @@
             {{ isEditMode ? 'Simpan Perubahan' : 'Buat Kebiasaan' }}
           </ion-button>
           
-          <ion-button expand="block" fill="outline" router-link="/home">
+          <ion-button expand="block" fill="outline" router-link="/tabs/home">
             Batal
           </ion-button>
         </div>
@@ -146,11 +147,7 @@ const clearTime = () => {
 };
 
 const formatTime = (time: string): string => {
-  const [hours, minutes] = time.split(':');
-  const hour = parseInt(hours);
-  const ampm = hour >= 12 ? 'PM' : 'AM';
-  const hour12 = hour % 12 || 12;
-  return `${hour12}:${minutes} ${ampm}`;
+  return time; // Time is stored as HH:mm, just display it directly in 24h format
 };
 
 const saveHabit = async () => {
@@ -175,10 +172,8 @@ const saveHabit = async () => {
 
     showToast.value = true;
     
-    // Navigate back after a short delay
-    setTimeout(() => {
-      router.push('/home');
-    }, 500);
+    // Navigate back to home
+    router.push('/tabs/home');
   } catch (error) {
     console.error('Error saving habit:', error);
     toastMessage.value = 'Gagal menyimpan kebiasaan. Silakan coba lagi.';
@@ -197,7 +192,7 @@ onMounted(async () => {
       reminderTime.value = habit.reminderTime || null;
     } else {
       // Habit not found, redirect to home
-      router.push('/home');
+      router.push('/tabs/home');
     }
   }
 });
@@ -205,7 +200,7 @@ onMounted(async () => {
 
 <style scoped>
 ion-toolbar {
-  --background: transparent;
+  --background: var(--app-header-gradient);
   --color: var(--app-text-primary);
 }
 
@@ -274,6 +269,11 @@ ion-content {
   --border-color: rgba(102, 187, 106, 0.3);
   --color: var(--app-text-primary);
   --placeholder-color: var(--ion-color-step-400);
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  --min-height: auto;
   border-radius: 12px;
   margin-bottom: 16px;
   border: 1px solid rgba(102, 187, 106, 0.1);

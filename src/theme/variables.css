@@ -200,20 +200,29 @@ ion-button {
   --border-radius: 12px;
 }
 
-/* Custom scrollbar for webkit browsers */
+/* Custom scrollbar - Completely Hidden */
+* {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE or Edge */
+}
+
 ::-webkit-scrollbar {
-  width: 8px;
+  display: none;
+  /* Chrome, Safari, Opera */
+  width: 0px;
+  background: transparent;
 }
 
-::-webkit-scrollbar-track {
-  background: #121C14;
+*::-webkit-scrollbar {
+  display: none;
+  width: 0px;
+  background: transparent;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #2E7D32;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #1B5E20;
+ion-content {
+  --background: var(--app-bg-gradient);
+  /* Ensure internal scrollbar is hidden if exposed via variables */
+  --padding-bottom: 0;
 }
